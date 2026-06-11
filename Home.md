@@ -31,7 +31,21 @@ Preliminary work, followed by proposed next steps.
 
 Create a unit test for a Skill intended to generate code for a quantitative task. There should be a synthetic or real data set, and one or more right answers that can be tested. This could be adapted from existing package unit tests or vignettes. The unit test would include a) some written instructions (ideally in multiple versions, from vague to detailed), and b) a testable answer that generated code should produce.
 
-### Automated unit testing
+### CI/CI for Skills
 
 1. Create a GitHub Action that loads the Skill, performs the unit test, and returns a pass/fail
 2. Support testing the skill using a matrix of LLM models
+
+## Security Audit
+
+Continue with existing core set of packages, and:
+* Try using another agent to verify/exploit vulnerabilities
+* Try using another agent to create patches
+
+## Package review
+
+* Look for true positive / true negative packages, e.g.:
+    - “rotate” in EBImage (for EBImage objects) and in SpatialData (for SpatialData objects) conflict. ggtree defines `rotate` that conflicts with BiocGenerics. Also the ecolitk package. These conflicts are hard to find for reviewers and would be good to automatically detect system-wide.
+
+* Get more people to try [BiocReviews](https://github.com/LiNk-NY/BiocReviews) on different packages and solicit feedback.
+
