@@ -49,3 +49,8 @@ Continue with existing core set of packages, and:
 
 * Get more people to try [BiocReviews](https://github.com/LiNk-NY/BiocReviews) on different packages and solicit feedback.
 
+# Process
+
+* Give interested collaborators write access to this repo but protect main branch
+* Use this repo's [issues](https://github.com/Bioconductor/ai-agent-skills/issues) and potentially a [project board](https://github.com/Bioconductor/ai-agent-skills/projects). 
+* Create some "good first issues" and track tests and results etc occurring at different sites, like BiocReviews
