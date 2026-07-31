@@ -39,10 +39,10 @@ AI coding agents are powerful tools that can accelerate software development and
 
 ### In Scope
 - **Skill Development**: Creating, testing, and maintaining workflow orchestration skills for package development, analysis, documentation, and review.
+- **Protocol Development**: Encoding known valid methods (e.g. from publications, workflows, vignettes) as composable protocols that will provide agents with provenance, citations, and trust metrics.
 - **Standards Enforcement**: Automated validation of skills against structural and qualitative guidelines (CI/CD integration).
 - **Documentation & Training**: Tutorials, workshops, and examples demonstrating effective agent use.
 - **Cross-Platform Adaptation**: Ensuring skills work reliably across Claude Code, GitHub Copilot, Gemini Code Assist, and other agents.
-- **Community Engagement**: Gathering feedback, prioritizing skill development, and onboarding contributors.
 
 ### Out of Scope (for now)
 - Model training or fine-tuning (we work with existing foundation models)
