@@ -18,7 +18,7 @@ Levi Waldron, Sean Davis, Federico Marini, Sabuj Bhowmick, ...
 
 * Bioconductor Skills [repository](https://github.com/bioconductor/ai-agent-skills) and [GitHub Pages site](https://bioconductor.github.io/ai-agent-skills/)
 * [Other preliminary work](https://github.com/Bioconductor/ai-agent-skills/wiki)
-* Join the [Working Group's Google Group](https://groups.google.com/g/bioc-agentic-ai) ("click "Ask to join group")
+* Join the [Working Group's Google Group](https://groups.google.com/g/bioc-agentic-ai) (click "Ask to join group")
 
 ## Justification for Necessity
 
