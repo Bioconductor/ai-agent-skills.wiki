@@ -8,7 +8,7 @@ The Bioconductor Agentic AI Working Group advances the effective, responsible, a
 
 ## Lead
 
-TBD (Levi Waldron, Sean Davis, or others)
+Levi Waldron & Sean Davis, or TBD there is other interest
 
 ## Initial Members
 
@@ -27,10 +27,10 @@ AI coding agents are powerful tools that can accelerate software development and
 ## Initial Goals
 
 1. **Democratize AI-Augmented Development**  
-   Lower barriers to adopting agentic AI tools so developers of all experience levels can accelerate their work without sacrificing quality or learning.
+   Lower barriers to adopting agentic AI tools so developers and users of all experience levels can accelerate their work.
 
 2. **Increase Transparency, Trustworthiness, and Reliability of Agentic Workflows**
-   Translate Bioconductor's coding standards and statistical/computational protocols into machine-executable skills that AI agents can reliably follow, ensuring workflows provide citation, provenance, and trust metrics.
+   Translate Bioconductor's coding standards and statistical/computational protocols into machine-executable skills and protocols that AI agents can reliably follow, ensuring workflows provide citation, provenance, and trust metrics.
 
 3. **Keep Workflows Agent-Agnostic**  
    Develop methods that work across platforms (Claude Code, GitHub Copilot, Gemini, Aider, etc.), in keeping with Bioconductor's longstanding commitment to interoperability.
